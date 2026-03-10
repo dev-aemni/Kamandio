@@ -1,0 +1,12 @@
+Title:kmdtitle{
+    color=#00ffcc
+    info="[ CYBER NODE INITIALIZED ]"
+    art_start
+   _____
+  / ____|
+ | |     ___  _ __ ___
+ | |    / _ \| '__/ _ \
+ | |___| (_) | | |  __/
+  \_____\___/|_|  \___|
+    art_end
+}.KAMANDIO_TITLE

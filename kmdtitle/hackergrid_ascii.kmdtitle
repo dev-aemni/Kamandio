@@ -1,0 +1,11 @@
+Title:kmdtitle{
+    color=#00ff00
+    info="[ ACCESSING MAINFRAME ]"
+    art_start
+ _   _    _    ____ _  __
+| | | |  / \  / ___| |/ /
+| |_| | / _ \| |   | ' /
+|  _  |/ ___ \ |___| . \
+|_| |_/_/   \_\____|_|\_\
+    art_end
+}.KAMANDIO_TITLE

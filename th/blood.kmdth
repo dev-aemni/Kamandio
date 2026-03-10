@@ -1,0 +1,11 @@
+Gradient:kmdth{
+    bg{
+        1=#1f0000
+        2=#4a0000
+        3=#000000
+    }
+    fg{
+        1=#ffcccc
+    }
+    prompt=#ff0000
+}.KAMANDIO_THEME

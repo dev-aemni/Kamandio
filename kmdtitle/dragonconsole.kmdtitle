@@ -1,0 +1,11 @@
+Title:kmdtitle{
+    color=#ff3300
+    info="[ DRAGON CORE TERMINAL ]"
+    art_start
+     / \  //\
+    /   \//  \
+   /          \
+  /   /\  /\   \
+ /___/  \/  \___\
+    art_end
+}.KAMANDIO_TITLE
