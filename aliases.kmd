@@ -1,0 +1,47 @@
+h=helpx
+help=helpx
+
+cl=clear
+c=cls
+q=exit
+
+..=cd ..
+...=cd ..\..
+home=cd %USERPROFILE%
+desk=cd %USERPROFILE%\Desktop
+docs=cd %USERPROFILE%\Documents
+dl=cd %USERPROFILE%\Downloads
+
+ll=ls -a
+la=ls -a
+pw=pwd
+mkd=mkdir
+rmf=rm -r
+op=open .
+
+a=alias
+unalias=alias -d
+
+th=theme
+scr=script
+enc=utx encode
+dec=utx decode
+idc=id
+lm=lem
+
+net=ports
+ps=proc list
+pfind=proc find
+pkill=proc kill
+
+scanlocal=scan 127.0.0.1 120
+scanlan=scan 192.168.1.1 120
+sys=fetch
+
+ip=ifconfig
+dns=nslookup
+flushdns=ipconfig /flushdns
+who=whoami
+path=echo %PATH%
+print=echo
+?=features
